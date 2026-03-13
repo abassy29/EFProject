@@ -1,0 +1,580 @@
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.AssemblyReference.cache
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.Form1.resources
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.GenerateResource.cache
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.AssemblyInfoInputs.cache
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.AssemblyInfo.cs
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.CoreCompileInputs.cache
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.exe
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.dll.config
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.deps.json
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.runtimeconfig.json
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.pdb
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Azure.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Azure.Identity.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Charts.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.CodeParser.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Data.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.2.UI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataVisualization.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Diagram.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Drawing.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Images.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Map.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Mvvm.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Office.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.2.Drawing.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Printing.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.2.Export.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Core.Desktop.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Sparkline.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.SpellChecker.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Spreadsheet.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.TreeMap.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Utils.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Utils.v25.2.UI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.Extensions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.UI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.Wizard.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraDiagram.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraDialogs.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Dialogs.v25.2.Core.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGantt.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Presets.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Win.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraMap.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraBars.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPdfViewer.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.2.Extensions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraRichEdit.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Extensions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Reporting.Extensions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Reporting.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraSpellChecker.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraSpreadsheet.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.2.UI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Xpo.v25.2.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Humanizer.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ClientModel.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Drawing.Common.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Memory.Data.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.NetFramingBase.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.NetTcp.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Duplex.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Security.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Text.Json.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.Up2Date
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\refint\EF_Project.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.pdb
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.genruntimeconfig.cache
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\ref\EF_Project.dll
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.ProductForm.resources
+F:\ITI SD\.Net\EF\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.CustomerForm.resources
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.exe
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.dll.config
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.deps.json
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.runtimeconfig.json
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\EF_Project.pdb
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Charts.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.CodeParser.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Data.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.2.UI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.DataVisualization.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Diagram.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Drawing.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Images.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Map.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Mvvm.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Office.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.2.Drawing.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Printing.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.2.Export.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Core.Desktop.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Sparkline.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.SpellChecker.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Spreadsheet.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.TreeMap.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Utils.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Utils.v25.2.UI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.Extensions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.UI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.2.Wizard.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraDiagram.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraDialogs.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Dialogs.v25.2.Core.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGantt.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Presets.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.2.Win.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraMap.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraBars.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPdfViewer.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.2.Extensions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraRichEdit.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Extensions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Reporting.Extensions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.2.Reporting.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraSpellChecker.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraSpreadsheet.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.2.UI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\DevExpress.Xpo.v25.2.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Humanizer.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Drawing.Common.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.NetFramingBase.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.NetTcp.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Duplex.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.Security.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.ServiceModel.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.AssemblyReference.cache
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.CustomerForm.resources
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.Form1.resources
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.ProductForm.resources
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.GenerateResource.cache
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.AssemblyInfoInputs.cache
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.AssemblyInfo.cs
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.CoreCompileInputs.cache
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.csproj.Up2Date
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\refint\EF_Project.dll
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.pdb
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\EF_Project.genruntimeconfig.cache
+D:\ITI\EF\EF final project\Project\EF_Project\EF_Project\obj\Debug\net8.0-windows\ref\EF_Project.dll
